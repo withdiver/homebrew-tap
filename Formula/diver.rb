@@ -5,12 +5,12 @@ class Diver < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/withdiver/diver-cli/releases/download/v0.4.2/diver-0.4.2-aarch64-apple-darwin.tar.gz"
-      sha256 "ef68c1d1528242ff531257e2e2ea97caccf4c79755e45f5865a68151a06f2843"
+      url "https://github.com/withdiver/diver-cli/releases/download/v0.5.0/diver-0.5.0-aarch64-apple-darwin.tar.gz"
+      sha256 "bd19bf718ad6b5dc6c35cc652ce0163e53237c0ea29b9a69bb7ed39d2b7f74cb"
     end
     on_intel do
-      url "https://github.com/withdiver/diver-cli/releases/download/v0.4.2/diver-0.4.2-x86_64-apple-darwin.tar.gz"
-      sha256 "3c0460022841fec23d13c791ea330542e6e67dcee65c7dbfb90d32f6ea847c0e"
+      url "https://github.com/withdiver/diver-cli/releases/download/v0.5.0/diver-0.5.0-x86_64-apple-darwin.tar.gz"
+      sha256 "e1d30c0598087d16076f2359989fb9896fa8a655a7a111867e1b4aa911fd10c1"
     end
   end
 
